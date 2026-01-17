@@ -164,3 +164,19 @@ VImp: What is the eaning of using -m and -a in the ansible command:
         -m yum
         -m copy
     if we ommit the -m from the ansible command , it by default pick -m command .
+
+How to create custom inventory file in ansible.
+    create a directory with name mkdir /mumbaiproj
+    vim inventory
+    [servers]
+    node1
+    server1
+
+    ansible -i mumbaiproj servers -m 'ping'
+
+How to make custom inventory as default directory.
+    create a file with the name ansible.cfg , this file should be on cwd from where you are running the ansible command.
+    vim ansible.cfg
+    [defaults]
+    inventory=/home/itadmin/mumbaiproj/inventory
+
