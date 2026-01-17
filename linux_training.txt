@@ -1,4 +1,4 @@
--------------------------------------------------------------------------------------------------------------------------------------chapter 19-----------------------------------------------------------------------------------------------------------------
+
 Ansible:
 Perform below command at all nodes:
     1-create itadmin user at all node and give sudo permission without password
@@ -145,6 +145,7 @@ Perform below command at all nodes:
         ansible all -m 'ping'
         ansible groupname(like wb) -m 'pin'
 
+
 -------------------------------------------------------------------------------------------------------------------------------------chapter 20-----------------------------------------------------------------------------------------------------------------
 chapter -20
 ansible:
@@ -179,4 +180,5 @@ How to make custom inventory as default directory.
     vim ansible.cfg
     [defaults]
     inventory=/home/itadmin/mumbaiproj/inventory
+
 
