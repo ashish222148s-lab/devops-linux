@@ -1,6 +1,4 @@
 
--------------------------------------------------------------------------------------------------------------------------------------chapter 19-----------------------------------------------------------------------------------------------------------------
-
 Ansible:
 Perform below command at all nodes:
     1-create itadmin user at all node and give sudo permission without password
@@ -183,5 +181,4 @@ How to make custom inventory as default directory.
     [defaults]
     inventory=/home/itadmin/mumbaiproj/inventory
 
-=======
 
